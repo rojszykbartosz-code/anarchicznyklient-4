@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "visualmod",
+  "version": "1.0.0",
+  "name": "Anarchiczny Klient",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.visualmod.VisualMod"] },
+  "mixins": ["visualmod.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "fabric-api": "*", "java": ">=21" }
+}

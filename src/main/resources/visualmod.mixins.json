@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "package": "pl.visualmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityMixin",
+    "PlayerEntityMixin",
+    "ClientPlayerMixin",
+    "CameraMixin",
+    "KeyboardInputMixin",
+    "MouseMixin",
+    "GameRendererMixin",
+    "HeldItemRendererMixin",
+    "InGameOverlayMixin",
+    "HurtCamMixin",
+    "HandledScreenAccessor",
+    "HandledScreenMixin",
+    "NickMixin",
+    "CrosshairMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

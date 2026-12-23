@@ -1,0 +1,52 @@
+{
+ "hit_klik": {
+  "sounds": [
+   "visualmod:hit_klik"
+  ]
+ },
+ "hit_banka": {
+  "sounds": [
+   "visualmod:hit_banka"
+  ]
+ },
+ "hit_krysztal": {
+  "sounds": [
+   "visualmod:hit_krysztal"
+  ]
+ },
+ "hit_stuk": {
+  "sounds": [
+   "visualmod:hit_stuk"
+  ]
+ },
+ "on": {
+  "sounds": [
+   "visualmod:on"
+  ]
+ },
+ "off": {
+  "sounds": [
+   "visualmod:off"
+  ]
+ },
+ "ui": {
+  "sounds": [
+   "visualmod:ui"
+  ]
+ },
+ "notify": {
+  "sounds": [
+   "visualmod:notify"
+  ]
+ },
+ "warn": {
+  "sounds": [
+   "visualmod:warn"
+  ]
+ },
+ "found": {
+  "sounds": [
+   "visualmod:found"
+  ]
+ }
+}
